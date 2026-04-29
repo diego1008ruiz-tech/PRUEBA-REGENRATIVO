@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soplador Regenerativo</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #111;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    h1 {
+      margin-bottom: 20px;
+      font-size: 1.5rem;
+      color: #f97316;
+    }
+    model-viewer {
+      width: 90vw;
+      max-width: 900px;
+      height: 70vh;
+      background: #1a1a1a;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Soplador Regenerativo 90°</h1>
+  <model-viewer
+    src="https://raw.githubusercontent.com/diego1008ruiz-tech/PRUEBA-REGENRATIVO/main/REGENRATIVO%2090%C2%B0%203%20NUEVO.glb"
+    alt="Soplador Regenerativo 90°"
+    auto-rotate
+    camera-controls
+    shadow-intensity="1">
+  </model-viewer>
+</body>
+</html>
